@@ -1,0 +1,13 @@
+name = "instagram-reply-automation"
+main = "src/index.ts"
+compatibility_date = "2025-01-15"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "KV"
+id = "89c86ec6d6c64fcab1e08d70487d6f62"
+
+# Daily token refresh — Instagram long-lived tokens expire after 60 days
+# and can be refreshed once they are at least 24 hours old.
+[triggers]
+crons = ["0 3 * * *"]

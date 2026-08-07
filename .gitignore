@@ -1,0 +1,8 @@
+node_modules/
+.dev.vars
+*.local
+.wrangler/
+dist/
+.DS_Store
+*.log
+"credintials.txt" 
