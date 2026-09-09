@@ -202,6 +202,3 @@ Webhook config page → **Test** next to `comments` → "Send to server". Sends 
 - **2026-06-22**: access token expired; automation silently dead (no alerting existed).
 - **2026-08-04 – 2026-08-07**: recovery. New token generated; discovered webhook signatures had been failing because `META_APP_SECRET` held the wrong secret — webhooks are signed with the **Instagram app secret** (`894569063625926`), not the parent app secret. Also `INSTAGRAM_ACCESS_TOKEN` was at one point stored as a single character due to a paste failure at wrangler's hidden prompt. Both fixed via pipe-form secret puts + empirical verification with the signed test script. Token auto-refresh cron added. Privacy page added and app published. End-to-end verified with a real comment.
 
-## License
-
-Private — not open source.
